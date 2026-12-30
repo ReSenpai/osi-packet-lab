@@ -19,7 +19,9 @@ const why=['HTTP передаёт метод, путь и заголовки.','
 const on=(id,fn)=>el(id).onclick=fn
 function feedback(msg,bad=false){el('feedback').className=bad?'err':'';el('feedback').textContent=msg}
 function go(k,msg=''){
- step=k;max=Math.max(k,max);render();if(msg)feedback(msg)
+ step=k;max=Math.max(k,max)
+ try{sessionStorage.setItem('osi-progress',JSON.stringify([step,max]))}catch{}
+ render();if(msg)feedback(msg)
 }
 function advance(msg){go(step+1,msg)}
 function render(){
@@ -142,4 +144,8 @@ function reset(){max=0;el('hex').hidden=true;go(0)}
 on('prev',()=>go(step-1));on('next',()=>go(step+1));on('reset',reset)
 on('toggle',()=>{el('hex').hidden=!el('hex').hidden;selected=steps[step][2];inspect()})
 el('scrub').oninput=e=>go(Math.min(max,+e.target.value))
+try{
+ const [current,limit]=JSON.parse(sessionStorage.getItem('osi-progress')||'[0,0]')
+ if(Number.isInteger(current)&&Number.isInteger(limit)&&current>=0&&current<=limit&&limit<steps.length){step=current;max=limit}
+}catch{}
 render()

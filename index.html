@@ -1,6 +1,6 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OSI Packet Lab · Конструктор пакета</title><link rel="stylesheet" href="style.css">
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OSI Packet Lab · Конструктор пакета</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="explore.css">
 <header><nav><svg width="42" height="42" viewBox="0 0 44 44" fill="#baf860" stroke="#241949" stroke-width="2.5" stroke-linejoin="round"><path d="M2 12L22 2 42 12V32L22 42 2 32Z"/><path fill="#9673ff" d="M2 12L22 22 42 12 22 2Z"/><path d="M22 22V42M12 7L32 17M8 21V26M15 24V29"/></svg><strong>OSI Packet Lab</strong><a href="quiz.html">★ Квиз</a><button id="reset">↻ Заново</button></nav></header>
-<main><div class="route"><svg viewBox="0 0 1200 206" aria-hidden="true"><defs>
+<div class="tabs" id="tabs"></div><main id="game"><div class="route"><svg viewBox="0 0 1200 206" aria-hidden="true"><defs>
 <radialGradient id="neb"><stop stop-color="#5935ab"/><stop offset="1" stop-color="#241951"/></radialGradient>
 <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse"><path d="M0 18L36 0 72 18 36 36Z" fill="none" stroke="#aa8dff" opacity=".12"/></pattern>
 <g id="isle" stroke="#150f36" stroke-width="3" stroke-linejoin="round"><ellipse cy="58" rx="82" ry="25" fill="#130935" stroke="none" opacity=".5"/><path d="M-89 0V22L-51 49 -6 65 53 46 89 21V0" fill="#6752b5"/><path d="M-51 22V49L-6 65V40M53 19V46L89 21V0" fill="#3f307e"/><path d="M-89 -4V10L-6 49 89 10V-4" fill="currentColor"/><path d="M-89 -4L-6 -45 89 -4 -6 36Z" fill="currentColor"/><path d="M-76 -4L-6 -37 73 -4 -6 28Z" fill="white" opacity=".25" stroke="white"/><path d="M-68 25v8m8-5v7m88 8v6m8-10v6" stroke="#ba9bff"/></g>
@@ -14,4 +14,4 @@
 <section class="tray"><small id="task"></small><p id="instruction"></p><div id="parts"></div><div id="feedback" role="status"></div></section></div>
 <section class="analysis"><div class="top"><h2>Путь кадра</h2><button id="toggle">Показать байты</button></div><div id="hops"></div><div id="hex" hidden></div></section>
 <footer>Учебная модель · Ethernet II / IPv4 / TCP / TLS 1.3 · Без NAT · Соединение уже открыто</footer></main>
-<script src="frames.js"></script><script src="lab.js"></script></html>
+<main id="explore" hidden></main><script src="frames.js"></script><script src="lab.js"></script><script src="explore.js"></script></html>

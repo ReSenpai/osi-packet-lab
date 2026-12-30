@@ -1,0 +1,45 @@
+.tabs,.flex,.player,.chooser,.pills{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.tabs{max-width:1260px;padding:0 3%;margin:16px auto 0}
+.tabs button,.tabs a,.pills button,.chooser button{padding:9px 13px;font-size:14px;box-shadow:none;background:transparent;border-color:transparent}
+.tabs a{margin-left:auto;border-color:#a197c3}
+.tabs .chosen,.pills .chosen,.chooser .chosen{background:#25194e;color:#ceff85}
+.tabs button{background:#e5defa}
+#explore{padding-bottom:32px}
+#explore .top{margin:22px 0 16px}
+#explore .layout{align-items:stretch}
+#explore section{overflow-wrap:anywhere}
+#explore .night{background:#25194e;color:white}
+.night small{color:#cdff83}
+.night h2{margin:12px 0;font-size:25px;line-height:1.2}
+.night p{color:#e6dffb;line-height:1.55}
+.night button{color:#24194e}
+#explore .detail{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #9777d955;flex-wrap:wrap}
+#explore code{font:600 15px Consolas}
+#explore .bytes{gap:4px}
+#explore .bytes button,#explore .binary span{box-shadow:none;border:2px solid transparent;padding:8px 0;text-align:center;border-radius:6px;font:700 14px Consolas}
+#explore .bytes button.related{border-color:#6555aa}
+#explore .bytes button.pick{background:#25194e;color:#c0fa63}
+#explore .binary{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:18px 0}
+.binary span{background:#ffcf74;color:#25194e}
+#explore .callout{margin:16px 0 4px;padding:13px;border-radius:12px;background:#eeeaff;color:#25194e}
+#explore .night .callout{background:#403266;color:white}
+#explore .player{margin-top:16px;padding:14px;justify-content:center}
+.player input{flex:1}
+#explore .unit{margin:9px 0 0;padding:10px 14px 14px;border:1px solid #322357;border-radius:12px;color:#25194e}
+#explore .cap{display:flex;justify-content:space-between;align-items:center;gap:5px;font-weight:700}
+#explore .cap button{padding:6px 10px;box-shadow:none;background:#ffffff75;font-size:14px}
+#explore .cap button.chosen{background:#25194e;color:white}
+#explore .unit.outer{background:#302360;color:white}
+#explore .comparison{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+#explore .comparison h2{margin:10px 0 16px;font-size:21px}
+#explore .comparison button{margin-top:16px;width:100%}
+#explore .giant{font-size:44px;font-weight:750;line-height:1.3}
+#explore .terminal{padding:16px;background:#170f38;border-radius:14px;color:#cdff83;font:600 16px/1.6 Consolas;margin:16px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+#explore .scope{background:#1b123f;border-radius:14px;margin:16px 0;width:100%;display:block}
+#explore .key{flex:1;min-width:28px;padding:9px 0}
+#explore .flex{margin-top:14px}
+#explore .packet{text-align:center;background:#fff;border-radius:8px;padding:15px 3px;color:#25194e;margin-top:8px}
+#explore .pills{margin-top:12px}
+#explore .summary{border:1px dashed #aa96e5;padding:12px;margin:14px 0;border-radius:12px}
+@media(max-width:850px){#explore .comparison{grid-template-columns:1fr}.tabs a{margin-left:0}.tabs{gap:3px}.tabs button,.tabs a,.chooser button,.pills button{padding:8px;font-size:13px}#explore .unit{padding:7px;margin-top:6px}#explore .cap button{font-size:13px;padding:5px}#explore .cap{font-size:13px}#explore .flex{gap:6px}.chooser{gap:3px}#explore .player input{min-width:95px}#explore .comparison .detail{font-size:14px}}
+@media(max-width:420px){#explore .bytes{gap:2px}#explore .key{min-width:24px}.tabs{margin-top:9px}#explore .comparison code{font-size:13px}}
